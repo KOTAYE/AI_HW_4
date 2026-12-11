@@ -30,13 +30,13 @@ def clean(sol):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--source", default="train", choices=["train", "synth"])
+    ap.add_argument("--source", default="train", choices=["train", "val", "synth"])
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--retries", type=int, default=2)
     args = ap.parse_args()
 
-    if args.source == "train":
-        df, _ = load_split()
+    if args.source in ("train", "val"):
+        df = load_split()[0 if args.source == "train" else 1]
     else:
         df = pd.read_csv(DATA / "synthetic.csv", dtype=str, keep_default_na=False)
     model, tok = load_model("qwen")
@@ -46,7 +46,7 @@ def main():
     preds = [answer_from_code(g, r["statement"]) for g, (_, r) in zip(gens, df.iterrows())]
 
     keep = {}
-    if args.source == "train":
+    if args.source in ("train", "val"):
         for i, (g, p, (_, r)) in enumerate(zip(gens, preds, df.iterrows())):
             if p == r["answer"] and clean(g):
                 keep[i] = clean(g)
@@ -65,7 +65,16 @@ def main():
         print(f"after retries verified {len(keep)}/{len(df)}", flush=True)
         answers = df.answer.tolist()
     else:
-        ok = [i for i, p in enumerate(preds) if p is not None and clean(gens[i])]
+        def school_like(ans, skill):
+            # random numbers can make a problem "unschool-like" (e.g. 79 km at 6 km/h); keep integer answers,
+            # short decimals, and fractions only where the skill itself is about fractions / division by 10^k
+            if ans is None or ans.startswith("-"):
+                return False
+            if "/" in ans:
+                return skill in ("F-MIXED", "F-REDUCE", "D-MUL10")
+            return "." not in ans or len(ans.split(".")[1]) <= 4
+        ok = [i for i, p in enumerate(preds) if school_like(p, df.iloc[i]["skill"]) and clean(gens[i])]
+        print(f"synthetic with school-like PoT answers {len(ok)}/{len(df)}", flush=True)
         cg = generate(model, tok, [chat_text(tok, cot(df.iloc[i]), qwen=True) for i in ok], max_new_tokens=768,
                       batch_size=args.bs, desc="teacher-cot-check",
                       cache_path=DATA / f"_cache_{args.source}_cot.jsonl")

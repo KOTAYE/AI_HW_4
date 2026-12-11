@@ -52,12 +52,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--variants", type=int, default=1)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--weak", nargs="*", default=["N-ROUND", "U-MASS", "U-LEN", "U-TIME", "D-ADD", "D-SUB", "D-MUL10",
+                                                   "F-REDUCE", "F-MIXED", "EQ-MUL", "N-POWER", "P-PCT", "G-VOL"],
+                    help="skills where the base model is weakest on validation: get --weak_variants variants")
+    ap.add_argument("--weak_variants", type=int, default=3)
     args = ap.parse_args()
     rnd = random.Random(args.seed)
     tr, _ = load_split()
     rows = []
     for _, r in tr.iterrows():
-        for v in range(args.variants):
+        for v in range(args.weak_variants if r["skill"] in args.weak else args.variants):
             s = perturb(r["statement"], rnd)
             if s != r["statement"]:
                 rows.append({"id": f"syn_{r['id']}_{v}", "skill": r["skill"], "statement": s})
