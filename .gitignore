@@ -1,0 +1,7 @@
+data/*.csv
+data/*.jsonl
+models/
+logs/
+__pycache__/
+.ipynb_checkpoints/
+*_ckpt/
