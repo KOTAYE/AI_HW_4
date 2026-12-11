@@ -31,7 +31,7 @@ def clean(sol):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", default="train", choices=["train", "synth"])
-    ap.add_argument("--bs", type=int, default=32)
+    ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--retries", type=int, default=4)
     args = ap.parse_args()
 

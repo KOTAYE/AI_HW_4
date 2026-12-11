@@ -116,8 +116,28 @@ CODE_RE = re.compile(r"```(?:python|py)?\s*\n(.*?)```", re.S)
 
 RUNNER = r'''
 import sys, json, io, contextlib, math
-from fractions import Fraction
+from fractions import Fraction as _Fraction
+
+
+def _exact(x):
+    # school numbers are written in decimal: Fraction(5.7) means 57/10, not the binary float; "5,7" means 5.7
+    if isinstance(x, float):
+        return _Fraction(repr(x))
+    if isinstance(x, str):
+        return _Fraction(x.strip().replace(",", ".").replace(" ", ""))
+    return _Fraction(x)
+
+
+class Fraction(_Fraction):
+    def __new__(cls, numerator=0, denominator=None):
+        v = _exact(numerator) if denominator is None else _exact(numerator) / _exact(denominator)
+        return _Fraction(v)
+
+
 src = open(sys.argv[1], encoding="utf-8").read()
+import re
+src = re.sub(r"^(\s*)from fractions import .*$", r"\1pass", src, flags=re.M)
+src = re.sub(r"\bfractions\.Fraction\b", "Fraction", src)
 g = {"Fraction": Fraction, "math": math, "__name__": "__main__"}
 buf = io.StringIO()
 try:
