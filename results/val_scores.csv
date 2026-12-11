@@ -2,3 +2,4 @@ model,strategy,acc,n,unparsed,minutes
 mamay,pot,0.8367,300,10,27.7
 mamay,pot,0.8533,300,3,27.7
 mamay_lora,pot,0.98,300,0,6.6
+mamay,direct,0.71,300,0,0.3

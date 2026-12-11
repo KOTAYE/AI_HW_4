@@ -1,5 +1,6 @@
 """Shared utilities for HW4: data, answer parsing / canonical formatting, model loading, batched generation,
 and execution of model-written Python code (tool use)."""
+import gc
 import json
 import os
 import re
@@ -256,6 +257,7 @@ def generate(model, tok, texts, max_new_tokens=512, batch_size=16, do_sample=Fal
 
     def run(idx):
         enc = tok([texts[i] for i in idx], return_tensors="pt", padding=True, add_special_tokens=False).to(0)
+        g, oom = None, False
         try:
             with torch.no_grad():
                 g = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=do_sample,
@@ -264,10 +266,13 @@ def generate(model, tok, texts, max_new_tokens=512, batch_size=16, do_sample=Fal
                                    num_return_sequences=num_return_sequences, eos_token_id=stop,
                                    pad_token_id=tok.pad_token_id)
         except torch.OutOfMemoryError:
-            del enc
+            oom = True  # handled outside the except block: the traceback keeps the activations alive
+        if oom:
+            del enc, g
+            gc.collect()
             torch.cuda.empty_cache()
-            if len(idx) == 1:
-                raise
+            if len(idx) == 1:  # a single sequence does not fit: give up on it rather than crash the run
+                return [[""] * num_return_sequences]
             h = len(idx) // 2
             return run(idx[:h]) + run(idx[h:])
         g = g[:, enc["input_ids"].shape[1]:]
