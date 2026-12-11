@@ -58,10 +58,12 @@ def main():
         texts = [chat_text(tok, build(r, pool=pool, solutions=sols), qwen=args.model == "qwen")
                  for _, r in df.iterrows()]
         t0 = time.time()
-        gens = generate(model, tok, texts, max_new_tokens=args.max_new, batch_size=args.bs,
-                        do_sample=args.sc > 1, num_return_sequences=args.sc, desc=f"{name}/{strat}")
-        dt = time.time() - t0
         sname = strat + (f"_sc{args.sc}" if args.sc > 1 else "")
+        (RESULTS / "gens" / "_cache").mkdir(exist_ok=True)
+        gens = generate(model, tok, texts, max_new_tokens=args.max_new, batch_size=args.bs,
+                        do_sample=args.sc > 1, num_return_sequences=args.sc, desc=f"{name}/{strat}",
+                        cache_path=RESULTS / "gens" / "_cache" / f"{name}_{sname}_{args.split}.jsonl")
+        dt = time.time() - t0
         rows = []
         for (_, r), g in zip(df.iterrows(), gens):
             answers = [parse(strat, x, r["statement"]) for x in g]

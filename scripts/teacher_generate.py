@@ -32,7 +32,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", default="train", choices=["train", "synth"])
     ap.add_argument("--bs", type=int, default=16)
-    ap.add_argument("--retries", type=int, default=4)
+    ap.add_argument("--retries", type=int, default=2)
     args = ap.parse_args()
 
     if args.source == "train":
@@ -41,7 +41,8 @@ def main():
         df = pd.read_csv(DATA / "synthetic.csv", dtype=str, keep_default_na=False)
     model, tok = load_model("qwen")
     texts = [chat_text(tok, pot(r), qwen=True) for _, r in df.iterrows()]
-    gens = [g[0] for g in generate(model, tok, texts, max_new_tokens=640, batch_size=args.bs, desc="teacher-pot")]
+    gens = [g[0] for g in generate(model, tok, texts, max_new_tokens=640, batch_size=args.bs, desc="teacher-pot",
+                                 cache_path=DATA / f"_cache_{args.source}_pot.jsonl")]
     preds = [answer_from_code(g, r["statement"]) for g, (_, r) in zip(gens, df.iterrows())]
 
     keep = {}
@@ -53,7 +54,8 @@ def main():
         miss = [i for i in range(len(df)) if i not in keep]
         if miss and args.retries:
             sg = generate(model, tok, [texts[i] for i in miss], max_new_tokens=640, batch_size=args.bs,
-                          do_sample=True, temperature=0.8, num_return_sequences=args.retries, desc="teacher-retry")
+                          do_sample=True, temperature=0.8, num_return_sequences=args.retries, desc="teacher-retry",
+                          cache_path=DATA / f"_cache_{args.source}_retry.jsonl")
             for i, outs in zip(miss, sg):
                 r = df.iloc[i]
                 for g in outs:
@@ -65,7 +67,8 @@ def main():
     else:
         ok = [i for i, p in enumerate(preds) if p is not None and clean(gens[i])]
         cg = generate(model, tok, [chat_text(tok, cot(df.iloc[i]), qwen=True) for i in ok], max_new_tokens=768,
-                      batch_size=args.bs, desc="teacher-cot-check")
+                      batch_size=args.bs, desc="teacher-cot-check",
+                      cache_path=DATA / f"_cache_{args.source}_cot.jsonl")
         answers = [None] * len(df)
         for i, g in zip(ok, cg):
             if extract_answer(g[0], df.iloc[i]["statement"]) == preds[i]:

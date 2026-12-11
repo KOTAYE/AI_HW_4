@@ -25,17 +25,19 @@ def main():
     ap.add_argument("--epochs", type=float, default=2)
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--r", type=int, default=16)
-    ap.add_argument("--bs", type=int, default=4)
-    ap.add_argument("--accum", type=int, default=4)
+    ap.add_argument("--bs", type=int, default=1)
+    ap.add_argument("--accum", type=int, default=16)
     ap.add_argument("--max_len", type=int, default=768)
     args = ap.parse_args()
 
-    from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
+    from peft import LoraConfig, get_peft_model
     from transformers import (AutoModelForImageTextToText, AutoTokenizer, BitsAndBytesConfig, Trainer,
                               TrainingArguments)
 
     path = MODELS[args.model]
     tok = AutoTokenizer.from_pretrained(path)
+    free, total = torch.cuda.mem_get_info()  # fail with OOM instead of spilling into system RAM (Windows)
+    torch.cuda.set_per_process_memory_fraction((free - 400 * 2**20) / total)
     rows = [json.loads(l) for f in args.data for l in open(f, encoding="utf-8")]
     random.Random(0).shuffle(rows)
 
@@ -62,7 +64,9 @@ def main():
         quantization_config=BitsAndBytesConfig(
             load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16,
             bnb_4bit_use_double_quant=True, llm_int8_skip_modules=["vision_tower", "multi_modal_projector", "lm_head"]))
-    model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
+    # No prepare_model_for_kbit_training: it upcasts the 262k-token embedding matrix to fp32 (+1.3 GB).
+    model.config.use_cache = False
+    model.enable_input_require_grads()
     model = get_peft_model(model, LoraConfig(
         r=args.r, lora_alpha=2 * args.r, lora_dropout=0.05, task_type="CAUSAL_LM",
         target_modules=r".*language_model.*\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)"))
@@ -71,7 +75,7 @@ def main():
     targs = TrainingArguments(
         output_dir=args.out + "_ckpt", num_train_epochs=args.epochs, per_device_train_batch_size=args.bs,
         gradient_accumulation_steps=args.accum, learning_rate=args.lr, lr_scheduler_type="cosine",
-        warmup_ratio=0.05, logging_steps=10, save_strategy="no", bf16=True, report_to=[],
+        warmup_steps=0.05, logging_steps=10, save_strategy="no", bf16=True, report_to=[],
         gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
         remove_unused_columns=False, dataloader_num_workers=0, optim="paged_adamw_8bit", seed=0)
     Trainer(model=model, args=targs, train_dataset=feats, data_collator=collate).train()

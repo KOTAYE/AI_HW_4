@@ -225,7 +225,7 @@ def chat_text(tok, messages, qwen=False):
 
 
 def generate(model, tok, texts, max_new_tokens=512, batch_size=16, do_sample=False, temperature=0.7,
-             num_return_sequences=1, desc="gen"):
+             num_return_sequences=1, desc="gen", cache_path=None):
     """Batched generation over chat-formatted texts (sorted by length to reduce padding).
     Returns a list (one per text) of lists of `num_return_sequences` completions."""
     import torch
@@ -236,19 +236,56 @@ def generate(model, tok, texts, max_new_tokens=512, batch_size=16, do_sample=Fal
         i = tok.convert_tokens_to_ids(t)
         if isinstance(i, int) and i >= 0 and i != tok.unk_token_id:
             stop.append(i)
-    order = sorted(range(len(texts)), key=lambda i: -len(texts[i]))
+    # On Windows the driver silently spills GPU memory into system RAM (10x slower) instead of raising OOM.
+    # Cap PyTorch's allocator so we get a real OOM, and then split the batch.
+    if not getattr(generate, "_capped", False):
+        free, total = torch.cuda.mem_get_info()
+        used_by_others = total - free - torch.cuda.memory_reserved()
+        torch.cuda.set_per_process_memory_fraction(max(0.5, (total - used_by_others - 600 * 2**20) / total))
+        generate._capped = True
+
     out = [None] * len(texts)
-    bs = max(1, batch_size // num_return_sequences)
-    for s in tqdm(range(0, len(order), bs), desc=desc, mininterval=30):
-        idx = order[s:s + bs]
+    done = {}
+    if cache_path and os.path.exists(cache_path):  # resume after an interruption
+        for line in open(cache_path, encoding="utf-8"):
+            j = json.loads(line)
+            done[j["i"]] = j["out"]
+    for i, o in done.items():
+        out[i] = o
+    order = sorted((i for i in range(len(texts)) if i not in done), key=lambda i: -len(texts[i]))
+
+    def run(idx):
         enc = tok([texts[i] for i in idx], return_tensors="pt", padding=True, add_special_tokens=False).to(0)
-        with torch.no_grad():
-            g = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=do_sample,
-                               temperature=temperature if do_sample else None, top_p=0.95 if do_sample else None,
-                               top_k=None, num_return_sequences=num_return_sequences, eos_token_id=stop,
-                               pad_token_id=tok.pad_token_id)
+        try:
+            with torch.no_grad():
+                g = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=do_sample,
+                                   temperature=temperature if do_sample else None,
+                                   top_p=0.95 if do_sample else None, top_k=None,
+                                   num_return_sequences=num_return_sequences, eos_token_id=stop,
+                                   pad_token_id=tok.pad_token_id)
+        except torch.OutOfMemoryError:
+            del enc
+            torch.cuda.empty_cache()
+            if len(idx) == 1:
+                raise
+            h = len(idx) // 2
+            return run(idx[:h]) + run(idx[h:])
         g = g[:, enc["input_ids"].shape[1]:]
         dec = tok.batch_decode(g, skip_special_tokens=True)
-        for j, i in enumerate(idx):
-            out[i] = dec[j * num_return_sequences:(j + 1) * num_return_sequences]
+        del g, enc
+        torch.cuda.empty_cache()
+        return [dec[j * num_return_sequences:(j + 1) * num_return_sequences] for j in range(len(idx))]
+
+    bs = max(1, batch_size // num_return_sequences)
+    cache = open(cache_path, "a", encoding="utf-8") if cache_path else None
+    for s in tqdm(range(0, len(order), bs), desc=desc, mininterval=30):
+        idx = order[s:s + bs]
+        for i, o in zip(idx, run(idx)):
+            out[i] = o
+            if cache:
+                cache.write(json.dumps({"i": i, "out": o}, ensure_ascii=False) + "\n")
+        if cache:
+            cache.flush()
+    if cache:
+        cache.close()
     return out

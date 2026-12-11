@@ -5,3 +5,5 @@ logs/
 __pycache__/
 .ipynb_checkpoints/
 *_ckpt/
+results/gens/_cache/
+results/submissions/
