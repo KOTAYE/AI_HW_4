@@ -30,3 +30,6 @@ DATA="data/teacher_train.jsonl data/teacher_val.jsonl"; [ -n "$SYN" ] && DATA="$
 [ -f results/submissions/mamay_full_pot.csv ] || { python scripts/run_prompting.py --model mamay --adapter models/lora_mamay_full --tag full --strategies pot --split test --bs 16 && \
   kaggle competitions submit -c $C -f results/submissions/mamay_full_pot.csv -m "MamayLM + LoRA on all train.csv teacher solutions${SYN:+ + synthetic}, PoT"; }
 step "final done"; touch logs/final.done
+step "extra: self-consistency (5 sampled programs, majority vote) with the validated adapter"
+[ -f results/gens/mamay_lora_pot_sc5_val.jsonl ] || python scripts/run_prompting.py --model mamay --adapter models/lora_mamay --tag lora --strategies pot --sc 5 --bs 20
+python scripts/analyze.py; touch logs/extra.done

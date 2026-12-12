@@ -1,3 +1,11 @@
 run,acc,n,no_answer,other,typical
 mamay_lora_pot,0.98,300,0,3,3
+qwen_pot,0.93,300,8,9,4
 mamay_pot,0.8533333333333334,300,3,35,6
+gemma_pot,0.85,300,14,27,4
+gemma_fewshot,0.7866666666666666,300,0,55,9
+gemma_cot,0.7633333333333333,300,0,62,9
+mamay_cot,0.7533333333333333,300,0,69,5
+mamay_fewshot,0.7333333333333333,300,0,77,3
+mamay_direct,0.71,300,0,80,7
+gemma_direct,0.6633333333333333,300,0,82,19

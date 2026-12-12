@@ -3,3 +3,10 @@ mamay,pot,0.8367,300,10,27.7
 mamay,pot,0.8533,300,3,27.7
 mamay_lora,pot,0.98,300,0,6.6
 mamay,direct,0.71,300,0,0.3
+mamay,cot,0.7533,300,0,9.6
+mamay,fewshot,0.7333,300,0,1.4
+gemma,pot,0.85,300,14,4.2
+gemma,direct,0.6633,300,0,0.4
+gemma,cot,0.7633,300,0,15.2
+gemma,fewshot,0.7867,300,0,11.8
+qwen,pot,0.93,300,8,15.3

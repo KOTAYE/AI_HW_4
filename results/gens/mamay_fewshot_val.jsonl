@@ -1,0 +1,300 @@
+{"id": "eb0e2e", "skill": "MOTION", "gold": "54", "pred": "54", "answers": ["54"], "gen": "Відповідь: 54"}
+{"id": "77322a", "skill": "MOTION", "gold": "3", "pred": "3", "answers": ["3"], "gen": "Відповідь: 3"}
+{"id": "40724b", "skill": "N-GCD", "gold": "16", "pred": "16", "answers": ["16"], "gen": "Відповідь: 16"}
+{"id": "7a8789", "skill": "N-ROUND", "gold": "466000", "pred": "466000", "answers": ["466000"], "gen": "Відповідь: 466000"}
+{"id": "501430", "skill": "G-VOL", "gold": "8", "pred": "8", "answers": ["8"], "gen": "Відповідь: 8"}
+{"id": "ef463c", "skill": "N-MUL-MULTI", "gold": "17748", "pred": "17952", "answers": ["17952"], "gen": "Проміжні результати: 1632, 16320.\nВідповідь: 17952"}
+{"id": "1a3aee", "skill": "P-PCT", "gold": "685", "pred": "676", "answers": ["676"], "gen": "Проміжні результати: 102/3.\nВідповідь: 676"}
+{"id": "0b7db2", "skill": "WORD-1", "gold": "63", "pred": "63", "answers": ["63"], "gen": "Відповідь: 63"}
+{"id": "2c19d5", "skill": "U-LEN", "gold": "20", "pred": "20", "answers": ["20"], "gen": "Відповідь: 20"}
+{"id": "5c0dc6", "skill": "MOTION", "gold": "804", "pred": "328", "answers": ["328"], "gen": "Відповідь: 328"}
+{"id": "8be40e", "skill": "D-ADD", "gold": "15.2", "pred": "15.2", "answers": ["15.2"], "gen": "Проміжні результати: 15.\nВідповідь: 15.2"}
+{"id": "38761b", "skill": "N-DIVTEST", "gold": "3", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "f87437", "skill": "EQ-MUL", "gold": "7", "pred": "7", "answers": ["7"], "gen": "Відповідь: 7"}
+{"id": "727f0a", "skill": "MOTION", "gold": "585", "pred": "315", "answers": ["315"], "gen": "Відповідь: 315"}
+{"id": "c6653c", "skill": "F-MIXED", "gold": "5", "pred": "5", "answers": ["5"], "gen": "Проміжні результати: 1.\nВідповідь: 5"}
+{"id": "cbb079", "skill": "N-GCD", "gold": "14", "pred": "14", "answers": ["14"], "gen": "Відповідь: 14"}
+{"id": "c414a1", "skill": "F-REDUCE", "gold": "4", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "2c718e", "skill": "G-VOL", "gold": "4", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "850567", "skill": "D-ADD", "gold": "9.7", "pred": "9.7", "answers": ["9.7"], "gen": "Проміжні результати: 9.\nВідповідь: 9.7"}
+{"id": "d065d4", "skill": "N-DIVTEST", "gold": "2", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "9b3be0", "skill": "N-GCD", "gold": "14", "pred": "14", "answers": ["14"], "gen": "Відповідь: 14"}
+{"id": "ff4457", "skill": "N-SUB-MULTI", "gold": "568", "pred": "568", "answers": ["568"], "gen": "Проміжні результати: 3.\nВідповідь: 568"}
+{"id": "094017", "skill": "F-REDUCE", "gold": "3", "pred": "3", "answers": ["3"], "gen": "Відповідь: 3"}
+{"id": "1f19c9", "skill": "N-DIVREM", "gold": "1", "pred": "1", "answers": ["1"], "gen": "Проміжні результати: 1.\nВідповідь: 1"}
+{"id": "15e5bc", "skill": "N-MUL-MULTI", "gold": "19314", "pred": "18644", "answers": ["18644"], "gen": "Проміжні результати: 1994, 16650.\nВідповідь: 18644"}
+{"id": "260679", "skill": "D-ADD", "gold": "12.4", "pred": "12.4", "answers": ["12.4"], "gen": "Проміжні результати: 12.\nВідповідь: 12.4"}
+{"id": "41e2a2", "skill": "N-LCM", "gold": "56", "pred": "56", "answers": ["56"], "gen": "Відповідь: 56"}
+{"id": "4dd75f", "skill": "N-ORDER", "gold": "92", "pred": "104", "answers": ["104"], "gen": "Проміжні результати: 30.\nВідповідь: 104"}
+{"id": "809211", "skill": "G-AREA", "gold": "3", "pred": "3", "answers": ["3"], "gen": "Відповідь: 3"}
+{"id": "0d621a", "skill": "D-MUL10", "gold": "586", "pred": "586", "answers": ["586"], "gen": "Відповідь: 586"}
+{"id": "b16734", "skill": "D-SUB", "gold": "4.28", "pred": "4.27", "answers": ["4.27"], "gen": "Проміжні результати: 427.\nВідповідь: 4.27"}
+{"id": "4dcd35", "skill": "D-MUL10", "gold": "515", "pred": "515", "answers": ["515"], "gen": "Відповідь: 515"}
+{"id": "2fec42", "skill": "N-SUB-MULTI", "gold": "685", "pred": "685", "answers": ["685"], "gen": "Проміжні результати: 1.\nВідповідь: 685"}
+{"id": "dfd956", "skill": "WORD-1", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Відповідь: 10"}
+{"id": "b16b89", "skill": "F-MIXED", "gold": "11", "pred": "11", "answers": ["11"], "gen": "Проміжні результати: 11.\nВідповідь: 11"}
+{"id": "230dad", "skill": "N-LCM", "gold": "105", "pred": "105", "answers": ["105"], "gen": "Відповідь: 105"}
+{"id": "861bea", "skill": "N-POWER", "gold": "62", "pred": "62", "answers": ["62"], "gen": "Проміжні результати: 49.\nВідповідь: 62"}
+{"id": "789cd1", "skill": "AVG", "gold": "21", "pred": "23", "answers": ["23"], "gen": "Проміжні результати: 78.\nВідповідь: 23"}
+{"id": "1f500d", "skill": "N-SUB-MULTI", "gold": "9", "pred": "9", "answers": ["9"], "gen": "Проміжні результати: 9.\nВідповідь: 9"}
+{"id": "25ce93", "skill": "N-MUL-MULTI", "gold": "33524", "pred": "35384", "answers": ["35384"], "gen": "Проміжні результати: 3944, 31440.\nВідповідь: 35384"}
+{"id": "36a00e", "skill": "EQ-ADD-SUB", "gold": "256", "pred": "256", "answers": ["256"], "gen": "Відповідь: 256"}
+{"id": "438973", "skill": "N-MUL-MULTI", "gold": "3000", "pred": "3600", "answers": ["3600"], "gen": "Проміжні результати: 600, 3000.\nВідповідь: 3600"}
+{"id": "9c6396", "skill": "D-MUL10", "gold": "463/500", "pred": "463/500", "answers": ["463/500"], "gen": "Відповідь: 0.926"}
+{"id": "4d32a8", "skill": "EQ-ADD-SUB", "gold": "21", "pred": "21", "answers": ["21"], "gen": "Відповідь: 21"}
+{"id": "0412b9", "skill": "EQ-MUL", "gold": "4", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "59a071", "skill": "N-DIV-MULTI", "gold": "4005", "pred": "4005", "answers": ["4005"], "gen": "Проміжні результати: 4005.\nВідповідь: 4005"}
+{"id": "8ff59c", "skill": "N-ROUND", "gold": "599700", "pred": "599700", "answers": ["599700"], "gen": "Відповідь: 599700"}
+{"id": "3be343", "skill": "N-GCD", "gold": "9", "pred": "9", "answers": ["9"], "gen": "Відповідь: 9"}
+{"id": "02e697", "skill": "EQ-ADD-SUB", "gold": "53", "pred": "53", "answers": ["53"], "gen": "Відповідь: 53"}
+{"id": "121abb", "skill": "U-MASS", "gold": "39", "pred": "39", "answers": ["39"], "gen": "Відповідь: 39"}
+{"id": "4bcb0e", "skill": "U-TIME", "gold": "1066", "pred": "1046", "answers": ["1046"], "gen": "Відповідь: 1046"}
+{"id": "0452cb", "skill": "U-LEN", "gold": "1234", "pred": "1234", "answers": ["1234"], "gen": "Відповідь: 1234"}
+{"id": "fe9fac", "skill": "EQ-MUL", "gold": "15", "pred": "15", "answers": ["15"], "gen": "Відповідь: 15"}
+{"id": "dd9a7e", "skill": "N-DIVTEST", "gold": "3", "pred": "8", "answers": ["8"], "gen": "Відповідь: 8"}
+{"id": "1c5df9", "skill": "AVG", "gold": "57", "pred": "57", "answers": ["57"], "gen": "Проміжні результати: 171.\nВідповідь: 57"}
+{"id": "f6aa03", "skill": "P-PCT", "gold": "81", "pred": "81", "answers": ["81"], "gen": "Проміжні результати: 81.\nВідповідь: 81"}
+{"id": "a54b3b", "skill": "N-SUB-MULTI", "gold": "92", "pred": "92", "answers": ["92"], "gen": "Проміжні результати: 9.\nВідповідь: 92"}
+{"id": "bd37cd", "skill": "D-SUB", "gold": "1.74", "pred": "1.67", "answers": ["1.67"], "gen": "Проміжні результати: 167.\nВідповідь: 1.67"}
+{"id": "f9c366", "skill": "N-LCM", "gold": "126", "pred": "189", "answers": ["189"], "gen": "Відповідь: 189"}
+{"id": "30b24f", "skill": "F-REDUCE", "gold": "5", "pred": "5", "answers": ["5"], "gen": "Відповідь: 5"}
+{"id": "797a33", "skill": "WORD-1", "gold": "60", "pred": "60", "answers": ["60"], "gen": "Відповідь: 60"}
+{"id": "b5fc68", "skill": "D-ADD", "gold": "12.3", "pred": "12.3", "answers": ["12.3"], "gen": "Проміжні результати: 12.\nВідповідь: 12.3"}
+{"id": "51b493", "skill": "N-GCD", "gold": "18", "pred": "18", "answers": ["18"], "gen": "Відповідь: 18"}
+{"id": "a5c58c", "skill": "N-DIV-MULTI", "gold": "4006", "pred": "4006", "answers": ["4006"], "gen": "Проміжні результати: 4006.\nВідповідь: 4006"}
+{"id": "39eb50", "skill": "P-PCT", "gold": "175", "pred": "175", "answers": ["175"], "gen": "Проміжні результати: 175/6.\nВідповідь: 175"}
+{"id": "d39318", "skill": "D-MUL10", "gold": "0.04876", "pred": "0.04876", "answers": ["0.04876"], "gen": "Відповідь: 0.04876"}
+{"id": "7510c3", "skill": "N-ROUND", "gold": "931000", "pred": "931000", "answers": ["931000"], "gen": "Відповідь: 931000"}
+{"id": "4c8da3", "skill": "N-MUL-MULTI", "gold": "4838", "pred": "4878", "answers": ["4878"], "gen": "Проміжні результати: 118, 4760.\nВідповідь: 4878"}
+{"id": "5007b4", "skill": "N-ROUND", "gold": "5000", "pred": "5000", "answers": ["5000"], "gen": "Відповідь: 5000"}
+{"id": "301d28", "skill": "G-AREA", "gold": "23", "pred": "23", "answers": ["23"], "gen": "Відповідь: 23"}
+{"id": "aea3ba", "skill": "EQ-ADD-SUB", "gold": "346", "pred": "346", "answers": ["346"], "gen": "Відповідь: 346"}
+{"id": "bd173f", "skill": "EQ-MUL", "gold": "7", "pred": "7", "answers": ["7"], "gen": "Відповідь: 7"}
+{"id": "54e4e4", "skill": "U-MASS", "gold": "24", "pred": "24", "answers": ["24"], "gen": "Відповідь: 24"}
+{"id": "5dfb9a", "skill": "N-LCM", "gold": "98", "pred": "98", "answers": ["98"], "gen": "Відповідь: 98"}
+{"id": "529c0c", "skill": "N-DIV-MULTI", "gold": "302", "pred": "302", "answers": ["302"], "gen": "Проміжні результати: 8.\nВідповідь: 302"}
+{"id": "122fe7", "skill": "WORD-2", "gold": "55", "pred": "275", "answers": ["275"], "gen": "Проміжні результати: 735.\nВідповідь: 275"}
+{"id": "9b7511", "skill": "N-SUB-MULTI", "gold": "93", "pred": "93", "answers": ["93"], "gen": "Проміжні результати: 9.\nВідповідь: 93"}
+{"id": "0941e6", "skill": "N-DIVTEST", "gold": "3", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "79e394", "skill": "P-PCT", "gold": "52", "pred": "52", "answers": ["52"], "gen": "Проміжні результати: 52/10.\nВідповідь: 52"}
+{"id": "b640d9", "skill": "F-MIXED", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Проміжні результати: 10.\nВідповідь: 10"}
+{"id": "ba5c87", "skill": "D-ADD", "gold": "7.5", "pred": "7.5", "answers": ["7.5"], "gen": "Проміжні результати: 6.\nВідповідь: 7.5"}
+{"id": "048184", "skill": "WORD-2", "gold": "86", "pred": "176", "answers": ["176"], "gen": "Проміжні результати: 365.\nВідповідь: 176"}
+{"id": "fd6cb5", "skill": "N-ROUND", "gold": "28530", "pred": "28530", "answers": ["28530"], "gen": "Відповідь: 28530"}
+{"id": "45eaec", "skill": "U-LEN", "gold": "54", "pred": "54", "answers": ["54"], "gen": "Відповідь: 54"}
+{"id": "498079", "skill": "D-SUB", "gold": "0.77", "pred": "0.76", "answers": ["0.76"], "gen": "Проміжні результати: 76.\nВідповідь: 0.76"}
+{"id": "8f68dc", "skill": "N-ROUND", "gold": "500", "pred": "500", "answers": ["500"], "gen": "Відповідь: 500"}
+{"id": "694d3a", "skill": "G-AREA", "gold": "8", "pred": "8", "answers": ["8"], "gen": "Відповідь: 8"}
+{"id": "10fa5b", "skill": "N-DIVTEST", "gold": "5", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "571635", "skill": "N-POWER", "gold": "324", "pred": "324", "answers": ["324"], "gen": "Проміжні результати: 324.\nВідповідь: 324"}
+{"id": "352589", "skill": "EQ-ADD-SUB", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Відповідь: 10"}
+{"id": "2063e8", "skill": "N-DIV-MULTI", "gold": "6003", "pred": "6003", "answers": ["6003"], "gen": "Проміжні результати: 6003.\nВідповідь: 6003"}
+{"id": "9e74d6", "skill": "N-MUL-MULTI", "gold": "36450", "pred": "38430", "answers": ["38430"], "gen": "Проміжні результати: 2430, 36000.\nВідповідь: 38430"}
+{"id": "64815e", "skill": "N-POWER", "gold": "79", "pred": "79", "answers": ["79"], "gen": "Проміжні результати: 64.\nВідповідь: 79"}
+{"id": "f0248f", "skill": "N-POWER", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Проміжні результати: 16.\nВідповідь: 10"}
+{"id": "ec42c9", "skill": "N-DIV-MULTI", "gold": "608", "pred": "608", "answers": ["608"], "gen": "Проміжні результати: 16.\nВідповідь: 608"}
+{"id": "349368", "skill": "F-MIXED", "gold": "1/7", "pred": "1/7", "answers": ["1/7"], "gen": "Проміжні результати: 9.\nВідповідь: 1/7"}
+{"id": "97e625", "skill": "EQ-MUL", "gold": "29", "pred": "28571428571428573/1000000000000000", "answers": ["28571428571428573/1000000000000000"], "gen": "Відповідь: 28.571428571428573"}
+{"id": "210611", "skill": "N-ADD-MULTI", "gold": "1075", "pred": "1075", "answers": ["1075"], "gen": "Проміжні результати: 11.\nВідповідь: 1075"}
+{"id": "9c63eb", "skill": "AVG", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Проміжні результати: 30.\nВідповідь: 10"}
+{"id": "19cb1b", "skill": "WORD-1", "gold": "300", "pred": "300", "answers": ["300"], "gen": "Відповідь: 300"}
+{"id": "8dfe3a", "skill": "N-ROUND", "gold": "38000", "pred": "38000", "answers": ["38000"], "gen": "Відповідь: 38000"}
+{"id": "e6b031", "skill": "MOTION", "gold": "152", "pred": "152", "answers": ["152"], "gen": "Відповідь: 152"}
+{"id": "e87c72", "skill": "P-PCT", "gold": "39", "pred": "39", "answers": ["39"], "gen": "Проміжні результати: 39.\nВідповідь: 39"}
+{"id": "cda984", "skill": "WORD-2", "gold": "608", "pred": "1762", "answers": ["1762"], "gen": "Проміжні результати: 1762.\nВідповідь: 1762"}
+{"id": "5bd50c", "skill": "P-PCT", "gold": "780", "pred": "1200", "answers": ["1200"], "gen": "Проміжні результати: 12/5.\nВідповідь: 1200"}
+{"id": "dcb370", "skill": "EQ-ADD-SUB", "gold": "301", "pred": "301", "answers": ["301"], "gen": "Відповідь: 301"}
+{"id": "91c41c", "skill": "N-LCM", "gold": "20", "pred": "20", "answers": ["20"], "gen": "Відповідь: 20"}
+{"id": "581dc2", "skill": "U-TIME", "gold": "673", "pred": "703", "answers": ["703"], "gen": "Відповідь: 703"}
+{"id": "001ddf", "skill": "F-REDUCE", "gold": "16", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "d371a2", "skill": "N-ROUND", "gold": "700", "pred": "740", "answers": ["740"], "gen": "Відповідь: 740"}
+{"id": "2db505", "skill": "MOTION", "gold": "4", "pred": "4", "answers": ["4"], "gen": "Проміжні результати: 4\nВідповідь: 4"}
+{"id": "892e3a", "skill": "D-SUB", "gold": "17.83", "pred": "1.77", "answers": ["1.77"], "gen": "Проміжні результати: 177.\nВідповідь: 1.77"}
+{"id": "1ebdef", "skill": "WORD-1", "gold": "673", "pred": "673", "answers": ["673"], "gen": "Відповідь: 673"}
+{"id": "11c1b8", "skill": "F-MIXED", "gold": "4/9", "pred": "2/3", "answers": ["2/3"], "gen": "Проміжні результати: 7.\nВідповідь: 6/9"}
+{"id": "498893", "skill": "N-ADD-MULTI", "gold": "763", "pred": "763", "answers": ["763"], "gen": "Проміжні результати: 11.\nВідповідь: 763"}
+{"id": "57f36c", "skill": "N-ORDER", "gold": "128", "pred": "72", "answers": ["72"], "gen": "Проміжні результати: 63.\nВідповідь: 72"}
+{"id": "5abfb8", "skill": "WORD-2", "gold": "14", "pred": "29/2", "answers": ["29/2"], "gen": "Проміжні результати: 178.\nВідповідь: 14.5"}
+{"id": "6504eb", "skill": "N-DIVTEST", "gold": "3", "pred": "2", "answers": ["2"], "gen": "Відповідь: 2"}
+{"id": "fb59ac", "skill": "N-DIVTEST", "gold": "1", "pred": "2", "answers": ["2"], "gen": "Відповідь: 2"}
+{"id": "ebec98", "skill": "AVG", "gold": "24", "pred": "24", "answers": ["24"], "gen": "Проміжні результати: 72.\nВідповідь: 24"}
+{"id": "33574a", "skill": "D-MUL10", "gold": "3711", "pred": "3711", "answers": ["3711"], "gen": "Відповідь: 3711"}
+{"id": "265c28", "skill": "N-ADD-MULTI", "gold": "585", "pred": "585", "answers": ["585"], "gen": "Проміжні результати: 13.\nВідповідь: 585"}
+{"id": "e7a82c", "skill": "N-SUB-MULTI", "gold": "246", "pred": "246", "answers": ["246"], "gen": "Проміжні результати: 1.\nВідповідь: 246"}
+{"id": "e900b4", "skill": "G-VOL", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Відповідь: 10"}
+{"id": "c15478", "skill": "EQ-MUL", "gold": "19", "pred": "19", "answers": ["19"], "gen": "Відповідь: 19"}
+{"id": "ce810e", "skill": "MOTION", "gold": "9", "pred": "9", "answers": ["9"], "gen": "Відповідь: 9"}
+{"id": "5ff31b", "skill": "U-MASS", "gold": "163", "pred": "1603", "answers": ["1603"], "gen": "Відповідь: 1603"}
+{"id": "4c180e", "skill": "AVG", "gold": "16", "pred": "16", "answers": ["16"], "gen": "Проміжні результати: 164.\nВідповідь: 16"}
+{"id": "c27f36", "skill": "U-TIME", "gold": "8", "pred": "8", "answers": ["8"], "gen": "Відповідь: 8"}
+{"id": "6c4e7f", "skill": "WORD-1", "gold": "522", "pred": "522", "answers": ["522"], "gen": "Відповідь: 522"}
+{"id": "074668", "skill": "N-DIV-MULTI", "gold": "8002", "pred": "8002", "answers": ["8002"], "gen": "Проміжні результати: 8002.\nВідповідь: 8002"}
+{"id": "cda69a", "skill": "U-LEN", "gold": "59", "pred": "59", "answers": ["59"], "gen": "Відповідь: 59"}
+{"id": "4d2ecb", "skill": "N-DIV-MULTI", "gold": "2073", "pred": "2073", "answers": ["2073"], "gen": "Проміжні результати: 2073.\nВідповідь: 2073"}
+{"id": "b14358", "skill": "N-ORDER", "gold": "16", "pred": "72", "answers": ["72"], "gen": "Проміжні результати: -16.\nВідповідь: 72"}
+{"id": "604574", "skill": "WORD-1", "gold": "15", "pred": "15", "answers": ["15"], "gen": "Відповідь: 15"}
+{"id": "983bab", "skill": "N-DIVREM", "gold": "3", "pred": "1", "answers": ["1"], "gen": "Проміжні результати: 3.\nВідповідь: 1"}
+{"id": "1dd608", "skill": "N-LCM", "gold": "210", "pred": "105", "answers": ["105"], "gen": "Відповідь: 105"}
+{"id": "cf02f1", "skill": "G-PERIM", "gold": "18", "pred": "18", "answers": ["18"], "gen": "Відповідь: 18"}
+{"id": "ac70e2", "skill": "U-TIME", "gold": "1380", "pred": "1380", "answers": ["1380"], "gen": "Відповідь: 1380"}
+{"id": "177ecd", "skill": "EQ-ADD-SUB", "gold": "170", "pred": "170", "answers": ["170"], "gen": "Відповідь: 170"}
+{"id": "b3eff5", "skill": "P-PCT", "gold": "159", "pred": "159", "answers": ["159"], "gen": "Проміжні результати: 795/100 * 20.\nВідповідь: 159"}
+{"id": "96a093", "skill": "F-REDUCE", "gold": "2", "pred": "2", "answers": ["2"], "gen": "Відповідь: 2"}
+{"id": "fee2e7", "skill": "MOTION", "gold": "28", "pred": "28", "answers": ["28"], "gen": "Відповідь: 28"}
+{"id": "719f9c", "skill": "N-DIVTEST", "gold": "4", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "0d15bb", "skill": "N-ROUND", "gold": "858800", "pred": "858800", "answers": ["858800"], "gen": "Відповідь: 858800"}
+{"id": "8101b2", "skill": "D-MUL10", "gold": "58220", "pred": "58220", "answers": ["58220"], "gen": "Відповідь: 58220"}
+{"id": "6cb34e", "skill": "N-GCD", "gold": "16", "pred": "16", "answers": ["16"], "gen": "Відповідь: 16"}
+{"id": "a6d83e", "skill": "U-MASS", "gold": "38000", "pred": "38000", "answers": ["38000"], "gen": "Відповідь: 38000"}
+{"id": "b3800e", "skill": "EQ-ADD-SUB", "gold": "166", "pred": "166", "answers": ["166"], "gen": "Відповідь: 166"}
+{"id": "4e0e88", "skill": "N-SUB-MULTI", "gold": "524", "pred": "524", "answers": ["524"], "gen": "Проміжні результати: 8.\nВідповідь: 524"}
+{"id": "f7eb0f", "skill": "D-SUB", "gold": "6.17", "pred": "6.16", "answers": ["6.16"], "gen": "Проміжні результати: 616.\nВідповідь: 6.16"}
+{"id": "13737a", "skill": "N-ROUND", "gold": "724140", "pred": "724100", "answers": ["724100"], "gen": "Відповідь: 724100"}
+{"id": "6a24b2", "skill": "N-ORDER", "gold": "42", "pred": "66", "answers": ["66"], "gen": "Проміжні результати: 42.\nВідповідь: 66"}
+{"id": "d1e290", "skill": "N-MUL-MULTI", "gold": "2030", "pred": "2170", "answers": ["2170"], "gen": "Проміжні результати: 230, 1400.\nВідповідь: 2170"}
+{"id": "160f52", "skill": "G-VOL", "gold": "1331", "pred": "1331", "answers": ["1331"], "gen": "Відповідь: 1331"}
+{"id": "dd8c2c", "skill": "D-SUB", "gold": "5.09", "pred": "5.01", "answers": ["5.01"], "gen": "Проміжні результати: 501.\nВідповідь: 5.01"}
+{"id": "fc6d06", "skill": "D-MUL10", "gold": "0.9632", "pred": "0.9632", "answers": ["0.9632"], "gen": "Відповідь: 0.9632"}
+{"id": "f85e9b", "skill": "N-MUL-MULTI", "gold": "29952", "pred": "30952", "answers": ["30952"], "gen": "Проміжні результати: 1872, 28080.\nВідповідь: 30 952"}
+{"id": "056b1e", "skill": "MOTION", "gold": "90", "pred": "90", "answers": ["90"], "gen": "Відповідь: 90"}
+{"id": "d0e304", "skill": "D-MUL10", "gold": "0.02534", "pred": "0.02534", "answers": ["0.02534"], "gen": "Відповідь: 0.02534"}
+{"id": "1b37ca", "skill": "N-SUB-MULTI", "gold": "606", "pred": "606", "answers": ["606"], "gen": "Проміжні результати: 1.\nВідповідь: 606"}
+{"id": "a1db67", "skill": "F-REDUCE", "gold": "15", "pred": "15", "answers": ["15"], "gen": "Відповідь: 15"}
+{"id": "162b1b", "skill": "N-GCD", "gold": "14", "pred": "14", "answers": ["14"], "gen": "Відповідь: 14"}
+{"id": "b2ef16", "skill": "U-LEN", "gold": "1605", "pred": "1605", "answers": ["1605"], "gen": "Відповідь: 1605"}
+{"id": "4e99b5", "skill": "U-TIME", "gold": "1200", "pred": "1200", "answers": ["1200"], "gen": "Відповідь: 1200"}
+{"id": "90f2e2", "skill": "U-MASS", "gold": "5", "pred": "5", "answers": ["5"], "gen": "Відповідь: 5"}
+{"id": "446e48", "skill": "N-ROUND", "gold": "2000", "pred": "2000", "answers": ["2000"], "gen": "Відповідь: 2000"}
+{"id": "01efc2", "skill": "D-SUB", "gold": "10.54", "pred": "10.53", "answers": ["10.53"], "gen": "Проміжні результати: 1053.\nВідповідь: 10.53"}
+{"id": "88e682", "skill": "N-ROUND", "gold": "37700", "pred": "37700", "answers": ["37700"], "gen": "Відповідь: 37700"}
+{"id": "964326", "skill": "G-PERIM", "gold": "12", "pred": "12", "answers": ["12"], "gen": "Відповідь: 12"}
+{"id": "1f262a", "skill": "EQ-ADD-SUB", "gold": "236", "pred": "236", "answers": ["236"], "gen": "Відповідь: 236"}
+{"id": "108175", "skill": "U-MASS", "gold": "3", "pred": "3", "answers": ["3"], "gen": "Відповідь: 3"}
+{"id": "edf178", "skill": "U-MASS", "gold": "3442", "pred": "3442", "answers": ["3442"], "gen": "Відповідь: 3442"}
+{"id": "bf71ca", "skill": "N-DIVREM", "gold": "7", "pred": "7", "answers": ["7"], "gen": "Проміжні результати: 7.\nВідповідь: 7"}
+{"id": "8aaaf2", "skill": "N-DIVREM", "gold": "2", "pred": "2", "answers": ["2"], "gen": "Проміжні результати: 2.\nВідповідь: 2"}
+{"id": "263ef4", "skill": "N-GCD", "gold": "8", "pred": "8", "answers": ["8"], "gen": "Відповідь: 8"}
+{"id": "44c5dd", "skill": "N-ORDER", "gold": "32", "pred": "28", "answers": ["28"], "gen": "Проміжні результати: 32.\nВідповідь: 28"}
+{"id": "c6c8cf", "skill": "WORD-2", "gold": "29", "pred": "39", "answers": ["39"], "gen": "Проміжні результати: 30.\nВідповідь: 39"}
+{"id": "47d0f6", "skill": "G-VOL", "gold": "10", "pred": "10", "answers": ["10"], "gen": "Відповідь: 10"}
+{"id": "5a091f", "skill": "N-SUB-MULTI", "gold": "112", "pred": "112", "answers": ["112"], "gen": "Проміжні результати: 1.\nВідповідь: 112"}
+{"id": "02df98", "skill": "P-PCT", "gold": "441", "pred": "432", "answers": ["432"], "gen": "Проміжні результати: 432/25.\nВідповідь: 432"}
+{"id": "782afe", "skill": "N-ADD-MULTI", "gold": "757", "pred": "757", "answers": ["757"], "gen": "Проміжні результати: 10.\nВідповідь: 757"}
+{"id": "802ed0", "skill": "P-PCT", "gold": "520", "pred": "260", "answers": ["260"], "gen": "Проміжні результати: 52/25.\nВідповідь: 260"}
+{"id": "664aaf", "skill": "U-TIME", "gold": "30", "pred": "30", "answers": ["30"], "gen": "Відповідь: 30"}
+{"id": "791572", "skill": "D-ADD", "gold": "11", "pred": "11", "answers": ["11"], "gen": "Проміжні результати: 10.\nВідповідь: 11"}
+{"id": "4ec0a9", "skill": "N-ADD-MULTI", "gold": "1522", "pred": "1522", "answers": ["1522"], "gen": "Проміжні результати: 11.\nВідповідь: 1522"}
+{"id": "d09fe2", "skill": "N-ORDER", "gold": "28", "pred": "28", "answers": ["28"], "gen": "Проміжні результати: 113 - 85 = 28.\nВідповідь: 28"}
+{"id": "e9e646", "skill": "D-SUB", "gold": "11.22", "pred": "11.18", "answers": ["11.18"], "gen": "Проміжні результати: 1118.\nВідповідь: 11.18"}
+{"id": "848320", "skill": "U-LEN", "gold": "32", "pred": "32", "answers": ["32"], "gen": "Відповідь: 32"}
+{"id": "845074", "skill": "D-ADD", "gold": "11", "pred": "11", "answers": ["11"], "gen": "Проміжні результати: 11.\nВідповідь: 11.0"}
+{"id": "864889", "skill": "U-MASS", "gold": "41", "pred": "401", "answers": ["401"], "gen": "Відповідь: 401"}
+{"id": "ce0b85", "skill": "AVG", "gold": "13", "pred": "13", "answers": ["13"], "gen": "Проміжні результати: 39.\nВідповідь: 13"}
+{"id": "c39805", "skill": "WORD-2", "gold": "12", "pred": "12", "answers": ["12"], "gen": "Проміжні результати: 12.\nВідповідь: 12"}
+{"id": "037ed9", "skill": "G-VOL", "gold": "6", "pred": "6", "answers": ["6"], "gen": "Відповідь: 6"}
+{"id": "dc6a5a", "skill": "WORD-2", "gold": "421", "pred": "421", "answers": ["421"], "gen": "Проміжні результати: 421.\nВідповідь: 421"}
+{"id": "4b5c1a", "skill": "N-ADD-MULTI", "gold": "951", "pred": "951", "answers": ["951"], "gen": "Проміжні результати: 10.\nВідповідь: 951"}
+{"id": "ab87eb", "skill": "U-LEN", "gold": "32", "pred": "32", "answers": ["32"], "gen": "Відповідь: 32"}
+{"id": "0dea93", "skill": "N-LCM", "gold": "120", "pred": "120", "answers": ["120"], "gen": "Відповідь: 120"}
+{"id": "723d82", "skill": "D-MUL10", "gold": "2521", "pred": "2521", "answers": ["2521"], "gen": "Відповідь: 2521"}
+{"id": "706478", "skill": "U-LEN", "gold": "29", "pred": "29", "answers": ["29"], "gen": "Відповідь: 29"}
+{"id": "0b62fb", "skill": "N-ORDER", "gold": "193", "pred": "193", "answers": ["193"], "gen": "Проміжні результати: 152.\nВідповідь: 193"}
+{"id": "5d4458", "skill": "F-REDUCE", "gold": "6", "pred": "10", "answers": ["10"], "gen": "Відповідь: 10"}
+{"id": "abbbcf", "skill": "N-DIVREM", "gold": "1", "pred": "1", "answers": ["1"], "gen": "Проміжні результати: 1.\nВідповідь: 1"}
+{"id": "1c3e16", "skill": "N-GCD", "gold": "16", "pred": "8", "answers": ["8"], "gen": "Відповідь: 8"}
+{"id": "202cb1", "skill": "N-MUL-MULTI", "gold": "1725", "pred": "1675", "answers": ["1675"], "gen": "Проміжні результати: 175, 1500.\nВідповідь: 1675"}
+{"id": "212751", "skill": "EQ-MUL", "gold": "23", "pred": "23", "answers": ["23"], "gen": "Відповідь: 23"}
+{"id": "a7d833", "skill": "N-ADD-MULTI", "gold": "1492", "pred": "1492", "answers": ["1492"], "gen": "Проміжні результати: 14.\nВідповідь: 1492"}
+{"id": "008297", "skill": "N-DIV-MULTI", "gold": "5802", "pred": "5802", "answers": ["5802"], "gen": "Проміжні результати: 12.\nВідповідь: 5802"}
+{"id": "dc6225", "skill": "WORD-1", "gold": "501", "pred": "501", "answers": ["501"], "gen": "Відповідь: 501"}
+{"id": "61dba7", "skill": "F-MIXED", "gold": "9", "pred": "9", "answers": ["9"], "gen": "Проміжні результати: 9.\nВідповідь: 9"}
+{"id": "e9af8e", "skill": "AVG", "gold": "53", "pred": "51", "answers": ["51"], "gen": "Проміжні результати: 204.\nВідповідь: 51"}
+{"id": "21a520", "skill": "AVG", "gold": "12", "pred": "11", "answers": ["11"], "gen": "Проміжні результати: 36.\nВідповідь: 11"}
+{"id": "fad0eb", "skill": "D-SUB", "gold": "18.78", "pred": "18.77", "answers": ["18.77"], "gen": "Проміжні результати: 1877.\nВідповідь: 18.77"}
+{"id": "fa20e6", "skill": "F-REDUCE", "gold": "7", "pred": "7", "answers": ["7"], "gen": "Відповідь: 7"}
+{"id": "eb436d", "skill": "F-MIXED", "gold": "12", "pred": "12", "answers": ["12"], "gen": "Проміжні результати: 12.\nВідповідь: 12"}
+{"id": "015c1d", "skill": "N-MUL-MULTI", "gold": "1445", "pred": "15455", "answers": ["15455"], "gen": "Проміжні результати: 1405, 14050.\nВідповідь: 15455"}
+{"id": "158a59", "skill": "WORD-2", "gold": "68", "pred": "68", "answers": ["68"], "gen": "Проміжні результати: 68.\nВідповідь: 68"}
+{"id": "d8ec58", "skill": "N-DIV-MULTI", "gold": "5606", "pred": "5606", "answers": ["5606"], "gen": "Проміжні результати: 5606.\nВідповідь: 5606"}
+{"id": "a23d39", "skill": "N-GCD", "gold": "14", "pred": "14", "answers": ["14"], "gen": "Відповідь: 14"}
+{"id": "37864d", "skill": "D-MUL10", "gold": "1988", "pred": "1988", "answers": ["1988"], "gen": "Відповідь: 1988"}
+{"id": "18ad80", "skill": "WORD-1", "gold": "607", "pred": "597", "answers": ["597"], "gen": "Відповідь: 597"}
+{"id": "4dc1de", "skill": "N-DIVREM", "gold": "9", "pred": "9", "answers": ["9"], "gen": "Проміжні результати: 9.\nВідповідь: 9"}
+{"id": "d043a7", "skill": "WORD-1", "gold": "671", "pred": "671", "answers": ["671"], "gen": "Відповідь: 671"}
+{"id": "f1761a", "skill": "WORD-2", "gold": "196", "pred": "308", "answers": ["308"], "gen": "Проміжні результати: 308.\nВідповідь: 308"}
+{"id": "277b5b", "skill": "N-DIV-MULTI", "gold": "6004", "pred": "6004", "answers": ["6004"], "gen": "Проміжні результати: 4202.\nВідповідь: 6004"}
+{"id": "98286e", "skill": "EQ-MUL", "gold": "30", "pred": "30", "answers": ["30"], "gen": "Відповідь: 30"}
+{"id": "2f9e09", "skill": "D-ADD", "gold": "16.1", "pred": "16.1", "answers": ["16.1"], "gen": "Проміжні результати: 16.\nВідповідь: 16.1"}
+{"id": "6e35de", "skill": "N-DIVTEST", "gold": "2", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "53758e", "skill": "F-REDUCE", "gold": "3", "pred": "3", "answers": ["3"], "gen": "Відповідь: 3"}
+{"id": "7d7f7f", "skill": "MOTION", "gold": "30", "pred": "30", "answers": ["30"], "gen": "Відповідь: 30"}
+{"id": "80aad9", "skill": "F-REDUCE", "gold": "5", "pred": "5", "answers": ["5"], "gen": "Відповідь: 5"}
+{"id": "fbcb36", "skill": "N-DIVREM", "gold": "21", "pred": "21", "answers": ["21"], "gen": "Проміжні результати: 21.\nВідповідь: 21"}
+{"id": "744be5", "skill": "N-POWER", "gold": "326", "pred": "326", "answers": ["326"], "gen": "Проміжні результати: 289.\nВідповідь: 326"}
+{"id": "279e69", "skill": "D-ADD", "gold": "10.2", "pred": "10.2", "answers": ["10.2"], "gen": "Проміжні результати: 10.\nВідповідь: 10.2"}
+{"id": "4a36b1", "skill": "U-LEN", "gold": "1513", "pred": "1513", "answers": ["1513"], "gen": "Відповідь: 1513"}
+{"id": "7b272a", "skill": "EQ-MUL", "gold": "32", "pred": "32", "answers": ["32"], "gen": "Відповідь: 32"}
+{"id": "8957fa", "skill": "N-DIVTEST", "gold": "2", "pred": "2", "answers": ["2"], "gen": "Відповідь: 2"}
+{"id": "ffe976", "skill": "N-ADD-MULTI", "gold": "1193", "pred": "1193", "answers": ["1193"], "gen": "Проміжні результати: 11.\nВідповідь: 1193"}
+{"id": "04c641", "skill": "EQ-MUL", "gold": "11", "pred": "11", "answers": ["11"], "gen": "Відповідь: 11"}
+{"id": "3c46bf", "skill": "WORD-2", "gold": "153", "pred": "218", "answers": ["218"], "gen": "Проміжні результати: 153.\nВідповідь: 218"}
+{"id": "82383c", "skill": "N-DIVTEST", "gold": "2", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "b0ec53", "skill": "F-REDUCE", "gold": "1", "pred": "1", "answers": ["1"], "gen": "Відповідь: 1"}
+{"id": "b5475c", "skill": "U-MASS", "gold": "48000", "pred": "48000", "answers": ["48000"], "gen": "Відповідь: 48000"}
+{"id": "b3cd1e", "skill": "N-MUL-MULTI", "gold": "752", "pred": "768", "answers": ["768"], "gen": "Проміжні результати: 282, 740.\nВідповідь: 768"}
+{"id": "130654", "skill": "N-DIVREM", "gold": "29", "pred": "29", "answers": ["29"], "gen": "Проміжні результати: 29.\nВідповідь: 29"}
+{"id": "20a958", "skill": "N-DIV-MULTI", "gold": "109", "pred": "109", "answers": ["109"], "gen": "Проміжні результати: 10.\nВідповідь: 109"}
+{"id": "cfd8c3", "skill": "N-ADD-MULTI", "gold": "1376", "pred": "1376", "answers": ["1376"], "gen": "Проміжні результати: 13.\nВідповідь: 1376"}
+{"id": "ddd284", "skill": "N-SUB-MULTI", "gold": "106", "pred": "106", "answers": ["106"], "gen": "Проміжні результати: 1.\nВідповідь: 106"}
+{"id": "5e933f", "skill": "N-ORDER", "gold": "2", "pred": "58", "answers": ["58"], "gen": "Проміжні результати: 42.\nВідповідь: 58"}
+{"id": "593840", "skill": "U-MASS", "gold": "16", "pred": "16", "answers": ["16"], "gen": "Відповідь: 16"}
+{"id": "5c10bb", "skill": "N-POWER", "gold": "753", "pred": "753", "answers": ["753"], "gen": "Проміжні результати: 729.\nВідповідь: 753"}
+{"id": "126337", "skill": "N-LCM", "gold": "189", "pred": "210", "answers": ["210"], "gen": "Відповідь: 210"}
+{"id": "5d501d", "skill": "MOTION", "gold": "59", "pred": "59", "answers": ["59"], "gen": "Відповідь: 59"}
+{"id": "afcc4d", "skill": "N-DIVREM", "gold": "18", "pred": "18", "answers": ["18"], "gen": "Проміжні результати: 18.\nВідповідь: 18"}
+{"id": "9382a4", "skill": "P-PCT", "gold": "183", "pred": "183", "answers": ["183"], "gen": "Проміжні результати: 75/100 * 244.\nВідповідь: 183"}
+{"id": "c30a51", "skill": "WORD-2", "gold": "266", "pred": "276", "answers": ["276"], "gen": "Проміжні результати: 276.\nВідповідь: 276"}
+{"id": "9f8abc", "skill": "N-POWER", "gold": "34", "pred": "34", "answers": ["34"], "gen": "Проміжні результати: 8 + 26 = 34.\nВідповідь: 34"}
+{"id": "b60086", "skill": "D-ADD", "gold": "9.2", "pred": "9.2", "answers": ["9.2"], "gen": "Проміжні результати: 9.\nВідповідь: 9.2"}
+{"id": "22d33a", "skill": "WORD-1", "gold": "3", "pred": "3", "answers": ["3"], "gen": "Відповідь: 3"}
+{"id": "cd2d13", "skill": "G-VOL", "gold": "12", "pred": "12", "answers": ["12"], "gen": "Відповідь: 12"}
+{"id": "eff490", "skill": "U-MASS", "gold": "198", "pred": "198", "answers": ["198"], "gen": "Відповідь: 198"}
+{"id": "e0df08", "skill": "N-SUB-MULTI", "gold": "42", "pred": "42", "answers": ["42"], "gen": "Проміжні результати: 4.\nВідповідь: 42"}
+{"id": "53b875", "skill": "N-ORDER", "gold": "134", "pred": "100", "answers": ["100"], "gen": "Проміжні результати: 130.\nВідповідь: 100"}
+{"id": "82206b", "skill": "U-TIME", "gold": "41", "pred": "41", "answers": ["41"], "gen": "Відповідь: 41"}
+{"id": "349f5a", "skill": "N-POWER", "gold": "228", "pred": "228", "answers": ["228"], "gen": "Проміжні результати: 225.\nВідповідь: 228"}
+{"id": "95572d", "skill": "U-TIME", "gold": "863", "pred": "923", "answers": ["923"], "gen": "Відповідь: 923"}
+{"id": "e858e7", "skill": "AVG", "gold": "11", "pred": "11", "answers": ["11"], "gen": "Проміжні результати: 34.\nВідповідь: 11"}
+{"id": "ed9cfe", "skill": "AVG", "gold": "16", "pred": "16", "answers": ["16"], "gen": "Проміжні результати: 64.\nВідповідь: 16"}
+{"id": "7ba481", "skill": "G-VOL", "gold": "88", "pred": "88", "answers": ["88"], "gen": "Відповідь: 88"}
+{"id": "6bc99b", "skill": "P-PCT", "gold": "159", "pred": "156", "answers": ["156"], "gen": "Проміжні результати: 156.\nВідповідь: 156"}
+{"id": "b0a148", "skill": "EQ-ADD-SUB", "gold": "317", "pred": "317", "answers": ["317"], "gen": "Відповідь: 317"}
+{"id": "f2aa78", "skill": "D-MUL10", "gold": "8.781", "pred": "8.781", "answers": ["8.781"], "gen": "Відповідь: 8.781"}
+{"id": "e05008", "skill": "AVG", "gold": "24", "pred": "23", "answers": ["23"], "gen": "Проміжні результати: 23.\nВідповідь: 23"}
+{"id": "d6986e", "skill": "EQ-ADD-SUB", "gold": "432", "pred": "432", "answers": ["432"], "gen": "Відповідь: 432"}
+{"id": "f8e1b2", "skill": "AVG", "gold": "39", "pred": "39", "answers": ["39"], "gen": "Проміжні результати: 117.\nВідповідь: 39"}
+{"id": "42fef7", "skill": "U-TIME", "gold": "28", "pred": "28", "answers": ["28"], "gen": "Відповідь: 28"}
+{"id": "730b89", "skill": "D-ADD", "gold": "17.1", "pred": "17.1", "answers": ["17.1"], "gen": "Проміжні результати: 17.\nВідповідь: 17.1"}
+{"id": "2bd8af", "skill": "N-SUB-MULTI", "gold": "106", "pred": "106", "answers": ["106"], "gen": "Проміжні результати: 1.\nВідповідь: 106"}
+{"id": "fd0e64", "skill": "N-ORDER", "gold": "42", "pred": "42", "answers": ["42"], "gen": "Проміжні результати: 42.\nВідповідь: 42"}
+{"id": "cc31b4", "skill": "U-LEN", "gold": "68", "pred": "68", "answers": ["68"], "gen": "Відповідь: 68"}
+{"id": "b17de8", "skill": "U-TIME", "gold": "2760", "pred": "2760", "answers": ["2760"], "gen": "Відповідь: 2760"}
+{"id": "64e572", "skill": "U-LEN", "gold": "7318", "pred": "7318", "answers": ["7318"], "gen": "Відповідь: 7318"}
+{"id": "c05126", "skill": "N-DIVTEST", "gold": "5", "pred": "4", "answers": ["4"], "gen": "Відповідь: 4"}
+{"id": "28bd45", "skill": "N-DIVREM", "gold": "25", "pred": "25", "answers": ["25"], "gen": "Проміжні результати: 25.\nВідповідь: 25"}
+{"id": "f522c5", "skill": "EQ-ADD-SUB", "gold": "124", "pred": "124", "answers": ["124"], "gen": "Відповідь: 124"}
+{"id": "02b123", "skill": "N-ORDER", "gold": "5", "pred": "5", "answers": ["5"], "gen": "Проміжні результати: 15.\nВідповідь: 5"}
+{"id": "751b4c", "skill": "N-ADD-MULTI", "gold": "1364", "pred": "1364", "answers": ["1364"], "gen": "Проміжні результати: 11.\nВідповідь: 1364"}
+{"id": "5aabbc", "skill": "D-SUB", "gold": "8.47", "pred": "8.7", "answers": ["8.7"], "gen": "Проміжні результати: 87.\nВідповідь: 8.7"}
+{"id": "46a02d", "skill": "EQ-MUL", "gold": "171", "pred": "171", "answers": ["171"], "gen": "Відповідь: 171"}
+{"id": "ac6856", "skill": "D-MUL10", "gold": "60.47", "pred": "60.47", "answers": ["60.47"], "gen": "Відповідь: 60.47"}
+{"id": "1295fb", "skill": "WORD-2", "gold": "115", "pred": "128", "answers": ["128"], "gen": "Проміжні результати: 128.\nВідповідь: 128"}
+{"id": "5a5fea", "skill": "D-SUB", "gold": "0.73", "pred": "0.79", "answers": ["0.79"], "gen": "Проміжні результати: 79.\nВідповідь: 0.79"}
+{"id": "0dbb88", "skill": "D-SUB", "gold": "4.83", "pred": "4.78", "answers": ["4.78"], "gen": "Проміжні результати: 478.\nВідповідь: 4.78"}
+{"id": "89be9c", "skill": "N-ADD-MULTI", "gold": "1701", "pred": "1701", "answers": ["1701"], "gen": "Проміжні результати: 17.\nВідповідь: 1701"}
+{"id": "e96fc5", "skill": "MOTION", "gold": "68", "pred": "68", "answers": ["68"], "gen": "Відповідь: 68"}
+{"id": "aa1bc2", "skill": "N-DIVREM", "gold": "8", "pred": "4", "answers": ["4"], "gen": "Проміжні результати: 4.\nВідповідь: 4"}
+{"id": "db0102", "skill": "N-ORDER", "gold": "104", "pred": "114", "answers": ["114"], "gen": "Проміжні результати: 105.\nВідповідь: 114"}
+{"id": "e406b3", "skill": "G-PERIM", "gold": "56", "pred": "56", "answers": ["56"], "gen": "Відповідь: 56"}
+{"id": "6bad6b", "skill": "N-ADD-MULTI", "gold": "1292", "pred": "1292", "answers": ["1292"], "gen": "Проміжні результати: 10.\nВідповідь: 1292"}
+{"id": "2986a3", "skill": "N-MUL-MULTI", "gold": "24186", "pred": "24346", "answers": ["24346"], "gen": "Проміжні результати: 2086, 22260.\nВідповідь: 24346"}

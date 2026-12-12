@@ -40,6 +40,4 @@ step "9. synthetic data + LoRA";
 [ -f data/teacher_synth.jsonl ] || python scripts/teacher_generate.py --source synth
 [ -f models/lora_mamay_syn/adapter_config.json ] || python scripts/train_lora.py --data data/teacher_train.jsonl data/teacher_synth.jsonl --out models/lora_mamay_syn
 val mamay pot --adapter models/lora_mamay_syn --tag lorasyn
-step "10. self-consistency (5 samples) with the LoRA model"
-[ -f $G/mamay_lora_pot_sc5_val.jsonl ] || python scripts/run_prompting.py --model mamay --adapter models/lora_mamay --tag lora --strategies pot --sc 5 --bs 20
 step "done"; touch logs/pipeline.done
