@@ -69,6 +69,10 @@ These are only the facts, numbers and file names to use. Numbers marked TBD will
   TBD. Can't be validated (no held-out rows left) → kept the validated adapter as the second final submission.
 - Self-consistency (5 sampled programs, majority vote) on validation: TBD.
 
+## Kaggle public LB
+- mamay_lora_pot (LoRA, train part): 0.98689
+- mamay_lorasyn_pot (LoRA, train part + synthetic): 0.98127 (val 98.33 %; difference within noise)
+
 ## Final Kaggle submissions to select (TBD)
 
 ## Reproduce
