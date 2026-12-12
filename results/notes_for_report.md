@@ -61,8 +61,8 @@ These are only the facts, numbers and file names to use. Numbers marked TBD will
 - New problems made by my code: each train-part statement re-written with random numbers of the same shape;
   3 variants for the skills weakest on validation, 1 for the rest → 2,212 problems. No answers computed by code.
 - Answers by the teacher; a problem is kept only if (a) the PoT answer is "school-like" (integer, ≤4 decimals,
-  fractions only in fraction skills): 1,684 / 2,212, and (b) an independent teacher CoT answer agrees: TBD.
-- LoRA on train part + synthetic: TBD % on validation (vs 98.0 %).
+  fractions only in fraction skills): 1,684 / 2,212, and (b) an independent teacher CoT answer agrees: 1,395 / 2,212 kept.
+- LoRA on train part + synthetic: 98.33 % on validation (vs 98.0 %), 0 unparsed.
 
 ## Final model
 - Same recipe retrained on all of train.csv (train part + 279 verified teacher solutions for validation rows)
