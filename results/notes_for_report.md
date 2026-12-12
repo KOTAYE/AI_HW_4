@@ -66,14 +66,18 @@ These are only the facts, numbers and file names to use. Numbers marked TBD will
 
 ## Final model
 - Same recipe retrained on all of train.csv (train part + 279 verified teacher solutions for validation rows)
-  TBD. Can't be validated (no held-out rows left) → kept the validated adapter as the second final submission.
-- Self-consistency (5 sampled programs, majority vote) on validation: TBD.
+  together with the 1,395 synthetic problems (360 steps, ~61 min). Can't be validated (no held-out rows left).
+  Test: 3 unparsed answers; public LB 0.98314.
+- Self-consistency (5 sampled programs, majority vote): not run — out of time (PC rebooted by Windows Update twice, power cut at 18:00).
 
 ## Kaggle public LB
 - mamay_lora_pot (LoRA, train part): 0.98689
 - mamay_lorasyn_pot (LoRA, train part + synthetic): 0.98127 (val 98.33 %; difference within noise)
+- mamay_full_pot (LoRA, all train.csv + synthetic): 0.98314
 
-## Final Kaggle submissions to select (TBD)
+## Final Kaggle submissions to select
+- mamay_lora_pot.csv (best public score, validated 98.0 %)
+- mamay_full_pot.csv (most training data) — or mamay_lorasyn_pot.csv (best validation 98.33 %)
 
 ## Reproduce
 ```
