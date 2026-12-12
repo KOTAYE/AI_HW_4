@@ -1,4 +1,5 @@
 run,acc,n,no_answer,other,typical
+mamay_lorasyn_pot,0.9833333333333333,300,0,2,3
 mamay_lora_pot,0.98,300,0,3,3
 qwen_pot,0.93,300,8,9,4
 mamay_pot,0.8533333333333334,300,3,35,6

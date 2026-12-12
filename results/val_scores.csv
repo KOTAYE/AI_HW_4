@@ -10,3 +10,4 @@ gemma,direct,0.6633,300,0,0.4
 gemma,cot,0.7633,300,0,15.2
 gemma,fewshot,0.7867,300,0,11.8
 qwen,pot,0.93,300,8,15.3
+mamay_lorasyn,pot,0.9833,300,0,6.7

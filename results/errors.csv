@@ -527,6 +527,11 @@ mamay_lora_pot,13737a,N-ROUND,724140,724150,typical
 mamay_lora_pot,446e48,N-ROUND,2000,1500,other
 mamay_lora_pot,edf178,U-MASS,3442,445,typical
 mamay_lora_pot,848320,U-LEN,32,16/5,other
+mamay_lorasyn_pot,e87c72,P-PCT,39,3900,typical
+mamay_lorasyn_pot,5bd50c,P-PCT,780,39/5,other
+mamay_lorasyn_pot,d371a2,N-ROUND,700,800,typical
+mamay_lorasyn_pot,802ed0,P-PCT,520,26/5,other
+mamay_lorasyn_pot,848320,U-LEN,32,3200,typical
 mamay_pot,8be40e,D-ADD,15.2,15,other
 mamay_pot,f87437,EQ-MUL,7,1,other
 mamay_pot,2c718e,G-VOL,4,1,other
